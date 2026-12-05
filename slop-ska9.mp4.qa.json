@@ -1,0 +1,21 @@
+{
+ "slug": "slop-ska9",
+ "mood": "chill",
+ "variant": {
+  "order": "how",
+  "hook": "counter",
+  "trans": "punch",
+  "cap": "band",
+  "bg": "stripes",
+  "font": 1,
+  "mood": "chill",
+  "cut": "launch",
+  "ac": "hsl(277 90% 45%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.1",
+ "black_segments": 0,
+ "bytes": 8716654,
+ "ok": true
+}

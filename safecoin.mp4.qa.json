@@ -1,0 +1,20 @@
+{
+ "slug": "safecoin",
+ "mood": "trap",
+ "variant": {
+  "order": "why",
+  "hook": "ring",
+  "trans": "glitch",
+  "cap": "band",
+  "bg": "grid",
+  "font": 1,
+  "mood": "trap",
+  "cut": "launch"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.5",
+ "black_segments": 0,
+ "bytes": 7502153,
+ "ok": true
+}

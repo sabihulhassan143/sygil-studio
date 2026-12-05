@@ -1,0 +1,21 @@
+{
+ "slug": "qbtc",
+ "mood": "trap",
+ "variant": {
+  "order": "why",
+  "hook": "stamp",
+  "trans": "wipe",
+  "cap": "band",
+  "bg": "rays",
+  "font": 0,
+  "mood": "trap",
+  "cut": "launch",
+  "ac": "hsl(34 87% 54%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.2",
+ "black_segments": 0,
+ "bytes": 11582103,
+ "ok": true
+}
