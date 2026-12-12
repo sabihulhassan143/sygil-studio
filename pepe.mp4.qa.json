@@ -1,0 +1,21 @@
+{
+ "slug": "pepe",
+ "mood": "chill",
+ "variant": {
+  "order": "why",
+  "hook": "ring",
+  "trans": "glitch",
+  "cap": "center",
+  "bg": "grid",
+  "font": 2,
+  "mood": "chill",
+  "cut": "launch",
+  "ac": "hsl(20 55% 45%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.2",
+ "black_segments": 0,
+ "bytes": 8959050,
+ "ok": true
+}

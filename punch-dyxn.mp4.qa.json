@@ -1,0 +1,21 @@
+{
+ "slug": "punch-dyxn",
+ "mood": "trap",
+ "variant": {
+  "order": "why",
+  "hook": "stamp",
+  "trans": "wipe",
+  "cap": "center",
+  "bg": "rays",
+  "font": 2,
+  "mood": "trap",
+  "cut": "launch",
+  "ac": "hsl(23 58% 45%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.2",
+ "black_segments": 0,
+ "bytes": 9659328,
+ "ok": true
+}

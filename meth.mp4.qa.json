@@ -1,0 +1,21 @@
+{
+ "slug": "meth",
+ "mood": "trap",
+ "variant": {
+  "order": "why",
+  "hook": "stamp",
+  "trans": "wipe",
+  "cap": "band",
+  "bg": "rays",
+  "font": 4,
+  "mood": "trap",
+  "cut": "launch",
+  "ac": "hsl(237 61% 62%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.2",
+ "black_segments": 0,
+ "bytes": 9164380,
+ "ok": true
+}

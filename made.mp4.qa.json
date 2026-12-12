@@ -1,0 +1,21 @@
+{
+ "slug": "made",
+ "mood": "luxury",
+ "variant": {
+  "order": "how",
+  "hook": "counter",
+  "trans": "punch",
+  "cap": "band",
+  "bg": "stripes",
+  "font": 4,
+  "mood": "luxury",
+  "cut": "launch",
+  "ac": "hsl(160 61% 45%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.3",
+ "black_segments": 0,
+ "bytes": 8267644,
+ "ok": true
+}

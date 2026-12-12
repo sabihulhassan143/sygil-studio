@@ -1,0 +1,28 @@
+{
+ "slug": "aliens",
+ "mood": "synthwave",
+ "variant": {
+  "order": "why",
+  "hook": "ring",
+  "trans": "glitch",
+  "cap": "band",
+  "bg": "grid",
+  "font": 2,
+  "mood": "synthwave",
+  "cut": "launch",
+  "ac": "hsl(43 55% 54%)"
+ },
+ "qa_overflow": [
+  {
+   "t": 22.4,
+   "overflow": [
+    "ename"
+   ]
+  }
+ ],
+ "page_errors": [],
+ "lufs": "-14.5",
+ "black_segments": 0,
+ "bytes": 7877845,
+ "ok": false
+}

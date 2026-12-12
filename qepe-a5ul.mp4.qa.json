@@ -1,0 +1,21 @@
+{
+ "slug": "qepe-a5ul",
+ "mood": "jpop",
+ "variant": {
+  "order": "how",
+  "hook": "counter",
+  "trans": "punch",
+  "cap": "top",
+  "bg": "stripes",
+  "font": 1,
+  "mood": "jpop",
+  "cut": "launch",
+  "ac": "hsl(80 74% 45%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.2",
+ "black_segments": 0,
+ "bytes": 9002106,
+ "ok": true
+}

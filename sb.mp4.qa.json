@@ -1,0 +1,21 @@
+{
+ "slug": "sb",
+ "mood": "military",
+ "variant": {
+  "order": "how",
+  "hook": "counter",
+  "trans": "punch",
+  "cap": "top",
+  "bg": "stripes",
+  "font": 0,
+  "mood": "military",
+  "cut": "launch",
+  "ac": "hsl(149 90% 45%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-13.9",
+ "black_segments": 0,
+ "bytes": 8600407,
+ "ok": true
+}
