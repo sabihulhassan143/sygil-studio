@@ -1,0 +1,28 @@
+{
+ "slug": "santaclawde",
+ "mood": "military",
+ "variant": {
+  "order": "how",
+  "hook": "split",
+  "trans": "flash",
+  "cap": "center",
+  "bg": "dots",
+  "font": 3,
+  "mood": "military",
+  "cut": "launch",
+  "ac": "hsl(14 71% 58%)"
+ },
+ "qa_overflow": [
+  {
+   "t": 22.4,
+   "overflow": [
+    "ename"
+   ]
+  }
+ ],
+ "page_errors": [],
+ "lufs": "-14.2",
+ "black_segments": 0,
+ "bytes": 7827438,
+ "ok": false
+}
