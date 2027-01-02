@@ -1,0 +1,21 @@
+{
+ "slug": "sapijiju",
+ "mood": "trap",
+ "variant": {
+  "order": "how",
+  "hook": "split",
+  "trans": "flash",
+  "cap": "top",
+  "bg": "dots",
+  "font": 4,
+  "mood": "trap",
+  "cut": "launch",
+  "ac": "hsl(35 70% 62%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.3",
+ "black_segments": 0,
+ "bytes": 7649797,
+ "ok": true
+}

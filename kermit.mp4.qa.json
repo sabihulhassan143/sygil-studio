@@ -1,0 +1,21 @@
+{
+ "slug": "kermit",
+ "mood": "jpop",
+ "variant": {
+  "order": "why",
+  "hook": "ring",
+  "trans": "glitch",
+  "cap": "center",
+  "bg": "grid",
+  "font": 2,
+  "mood": "jpop",
+  "cut": "launch",
+  "ac": "hsl(132 55% 50%)"
+ },
+ "qa_overflow": [],
+ "page_errors": [],
+ "lufs": "-14.2",
+ "black_segments": 0,
+ "bytes": 8993587,
+ "ok": true
+}
